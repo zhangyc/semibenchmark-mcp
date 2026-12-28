@@ -1,6 +1,6 @@
 {
   "name": "semibenchmark-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "mcpName": "com.semibenchmark/intelligence",
   "description": "Official Model Context Protocol (MCP) server and Agent Skill for SemiBenchmark Intelligence: Tier-1 semiconductor 1,000+ unit pricing quartiles (p25/p50/p75), SiC MOSFET mOhm*$ & memory $/Gbit cost-per-spec matrices, EOL/LTB alerts, and production BOM risk auditing.",
   "author": "SemiBenchmark Intelligence <research@semibenchmark.com>",

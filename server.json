@@ -4,11 +4,23 @@
   "title": "SemiBenchmark Semiconductor Pricing & BOM Audit",
   "description": "Tier-1 semiconductor price quartiles, SiC mOhm*$ & $/Gbit matrices, EOL alerts, and BOM audits.",
   "websiteUrl": "https://semibenchmark.com/connectors",
+  "icons": [
+    {
+      "src": "https://semibenchmark.com/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    },
+    {
+      "src": "https://semibenchmark.com/icon-mcp.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
   "repository": {
     "url": "https://github.com/zhangyc/semibenchmark-mcp",
     "source": "github"
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
   "remotes": [
     {
       "type": "streamable-http",
