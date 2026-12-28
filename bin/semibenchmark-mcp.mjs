@@ -2,23 +2,12 @@
 /**
  * SemiBenchmark Intelligence — Local Stdio-to-Streamable-HTTP MCP Bridge
  * Zero external dependencies (Node.js >= 18).
- *
- * Bridges stdio JSON-RPC 2.0 MCP frames (for Claude Desktop, Cursor, Glama Inspector,
- * or offline stdio hosts) directly to https://semibenchmark.com/api/mcp.
- *
- * Optional environment variable:
- *   SEMIBENCHMARK_API_KEY=sb_live_... (unlocks 75-300 MPN BOM audits & full Pro matrices)
  */
 
 import readline from "node:readline";
 
 const ENDPOINT = process.env.SEMIBENCHMARK_MCP_URL || "https://semibenchmark.com/api/mcp";
 const API_KEY = (process.env.SEMIBENCHMARK_API_KEY || "").trim();
-
-const rl = readline.createInterface({
-  input: process.stdin,
-  terminal: false,
-});
 
 async function forwardFrame(line) {
   const trimmed = line.trim();
@@ -43,7 +32,7 @@ async function forwardFrame(line) {
   const headers = {
     "Content-Type": "application/json",
     Accept: "application/json",
-    "User-Agent": "semibenchmark-mcp-stdio/1.0.0",
+    "User-Agent": "semibenchmark-mcp-stdio/1.0.1",
   };
   if (API_KEY) {
     headers.Authorization = `Bearer ${API_KEY}`;
@@ -62,7 +51,6 @@ async function forwardFrame(line) {
 
     const text = await res.text();
     if (text && text.trim()) {
-      // Ensure single-line JSON-RPC frame on stdout
       const compact = JSON.stringify(JSON.parse(text));
       process.stdout.write(compact + "\n");
     }
@@ -82,6 +70,17 @@ async function forwardFrame(line) {
   }
 }
 
-rl.on("line", (line) => {
-  void forwardFrame(line);
+async function main() {
+  const rl = readline.createInterface({
+    input: process.stdin,
+    terminal: false,
+  });
+
+  for await (const line of rl) {
+    await forwardFrame(line);
+  }
+}
+
+main().catch(() => {
+  process.exit(1);
 });
