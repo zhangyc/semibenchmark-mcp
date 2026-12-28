@@ -1,30 +1,51 @@
 {
   "name": "semibenchmark-mcp",
   "version": "1.0.0",
-  "description": "Official Model Context Protocol (MCP) server and Agent Skill for SemiBenchmark Intelligence: Tier-1 semiconductor 1,000+ unit pricing quartiles, SiC MOSFET mOhm*$ & memory $/Gbit cost-per-spec matrices, EOL/LTB alerts, and production BOM risk auditing.",
+  "mcpName": "com.semibenchmark/intelligence",
+  "description": "Official Model Context Protocol (MCP) server and Agent Skill for SemiBenchmark Intelligence: Tier-1 semiconductor 1,000+ unit pricing quartiles (p25/p50/p75), SiC MOSFET mOhm*$ & memory $/Gbit cost-per-spec matrices, EOL/LTB alerts, and production BOM risk auditing.",
+  "author": "SemiBenchmark Intelligence <research@semibenchmark.com>",
   "license": "MIT",
   "type": "module",
   "homepage": "https://semibenchmark.com/connectors",
   "repository": {
     "type": "git",
-    "url": "https://github.com/zhangyc/semibenchmark-mcp.git"
+    "url": "git+https://github.com/zhangyc/semibenchmark-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/zhangyc/semibenchmark-mcp/issues"
   },
   "bin": {
     "semibenchmark-mcp": "./bin/semibenchmark-mcp.mjs"
   },
+  "files": [
+    "bin/",
+    "skills/",
+    "server.json",
+    "glama.json",
+    "README.md",
+    "LICENSE"
+  ],
   "engines": {
     "node": ">=18.0.0"
   },
   "keywords": [
     "mcp",
+    "mcp-server",
+    "modelcontextprotocol",
     "model-context-protocol",
     "semiconductor",
+    "bom",
     "bom-audit",
+    "digikey",
+    "mouser",
     "hardware",
     "kicad",
     "altium",
     "supply-chain",
     "sic-mosfet",
+    "claude",
+    "cursor",
+    "gemini",
     "agent-skills"
   ]
 }
