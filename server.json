@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.semibenchmark/intelligence",
+  "title": "SemiBenchmark Semiconductor Pricing & BOM Audit",
+  "description": "Tier-1 semiconductor 1k+ unit price quartiles, SiC mOhm*$ & memory $/Gbit matrices, EOL/LTB alerts, and BOM risk audits.",
+  "websiteUrl": "https://semibenchmark.com/connectors",
+  "repository": {
+    "url": "https://github.com/zhangyc/semibenchmark-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://semibenchmark.com/api/mcp"
+    }
+  ]
+}
