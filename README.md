@@ -2,6 +2,7 @@
 
 [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=SemiBenchmark&connectorUrl=https%3A%2F%2Fsemibenchmark.com%2Fapi%2Fmcp%2Fpro)
 [![mcptry](https://mcptry.com/badge/com.semibenchmark/intelligence)](https://mcptry.com/servers/com.semibenchmark/intelligence)
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/zhangyc/semibenchmark-mcp)
 [![Glama MCP Server](https://glama.ai/mcp/servers/zhangyc/semibenchmark-mcp/badges/score.svg)](https://glama.ai/mcp/servers/zhangyc/semibenchmark-mcp)
 [![Glama Remote Connector](https://glama.ai/mcp/connectors/com.semibenchmark/intelligence/badges/score.svg)](https://glama.ai/mcp/connectors/com.semibenchmark/intelligence)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
